@@ -1,0 +1,5 @@
+{
+  "name": "Movie Booking Management System",
+  "description": "A complete web application to browse movies, view showtimes, and book tickets online. It includes separate interfaces for users and administrators to manage movies, showtimes, and bookings.",
+  "requestFramePermissions": []
+}
